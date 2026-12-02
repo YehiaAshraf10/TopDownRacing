@@ -28,4 +28,8 @@ public abstract class TrackObject {
     public double getHeight() { return height; }
     public boolean isActive() { return active; }
     public void setActive(boolean active) { this.active = active; }
+
+public HitBox getHitBox() {
+        return new HitBox(x, y, width, height);
+    }
 }
